@@ -140,8 +140,8 @@ Os dados cadastrados permanecem no dispositivo utilizado pelo usuário.
 Em breve, você poderá baixar e testar o aplicativo através do link abaixo:
 
 **Baixar o Moneyfy**
-
-> Substitua `COLOQUE_O_LINK_AQUI` pelo link do APK, Google Drive, GitHub Release ou outra plataforma onde o aplicativo estiver disponível.
+clique no link e baixe o apk
+> https://github.com/Shayder007/MoneyFy-/releases/download/untagged-e7d0261ebe58f71f5fd7/app-release.apk
 
 ---
 
